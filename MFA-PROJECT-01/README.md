@@ -194,7 +194,6 @@ flowchart LR
 2. Select `Test User 1` and choose **Delete**.
 
 ## 11. Screenshot index
-All images live in the `images/` folder. Blur usernames, IP addresses and request IDs before publishing.
 
 | File | Shows | Used in |
 |---|---|---|
